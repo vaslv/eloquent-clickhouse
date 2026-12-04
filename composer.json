@@ -23,7 +23,7 @@
         "laravel/pint": "^1.24",
         "phpstan/phpstan": "^2.0",
         "phpunit/phpunit": "^11.5",
-        "vaslv/composer-release": "^0.3"
+        "vaslv/composer-release": "^1.0"
     },
     "autoload": {
         "psr-4": {
