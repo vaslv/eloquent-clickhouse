@@ -17,7 +17,14 @@ SemVer guarantees cover the following; everything else under `src/` is internal.
 - Query builder, Eloquent and schema builder behaviour documented in the README,
   including the operations that deliberately throw.
 
-## [Unreleased]
+## [2.1.0] - 2026-12-14
+
+### Changed
+
+- Development: PHPUnit 12 and 13 are allowed alongside 11.5 (`^11.5|^12.0|^13.0`),
+  Pint is raised to `^1.32.2` (earlier versions are affected by GHSA-x3fj-vxgr-g763);
+  the CI test matrix installs without Pint, which only the analyse job runs.
+  Nothing changes for consumers.
 
 ## [2.0.4] - 2026-11-20
 
@@ -137,7 +144,8 @@ SemVer guarantees cover the following; everything else under `src/` is internal.
 
 - Initial release.
 
-[Unreleased]: https://github.com/vaslv/eloquent-clickhouse/compare/2.0.4...HEAD
+[Unreleased]: https://github.com/vaslv/eloquent-clickhouse/compare/2.1.0...HEAD
+[2.1.0]: https://github.com/vaslv/eloquent-clickhouse/compare/2.0.4...2.1.0
 [2.0.4]: https://github.com/vaslv/eloquent-clickhouse/compare/2.0.3...2.0.4
 [2.0.3]: https://github.com/vaslv/eloquent-clickhouse/compare/2.0.2...2.0.3
 [2.0.2]: https://github.com/vaslv/eloquent-clickhouse/compare/2.0.1...2.0.2
